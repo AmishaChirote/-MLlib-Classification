@@ -1,0 +1,75 @@
+2026-12-06 18:20:55,527 session started: local[2], driver memory 5g, shuffle partitions 16
+2026-12-06 18:22:21,210 t=2026-12-06T18:22:21+0000 lvl=info msg="join connections" obj=join id=4e422eb6a6e6 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,474 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=a4ed93c51989 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,475 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=b39aa29991e2 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,499 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=59b81510a293 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,499 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=6550e0e9f561 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,514 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=0d6bb475a160 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,518 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=77cbfdd82230 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,518 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=3a77c643968f l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,529 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=d37ff70fc414 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,529 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=2c0f3b230c21 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,800 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=aa6e191a3445 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,818 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=18229106a1d8 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,823 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=e45cd719e69c l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:23,823 t=2026-12-06T18:22:23+0000 lvl=info msg="join connections" obj=join id=dfc87bd5f60c l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:35,955 t=2026-12-06T18:22:35+0000 lvl=info msg="join connections" obj=join id=355cc4a0eb2f l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,587 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=3927d76dfafb l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,608 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=4569f9aca717 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,612 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=0c077845e7eb l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,612 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=496b1db4c166 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,621 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=af54c1fd35e0 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,635 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=8fdce61f269f l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,906 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=b4f3af5b2b11 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,911 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=4c5d52cc4b92 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,912 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=8da4a99689a8 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,915 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=0567676280bb l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,917 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=c90a5911b8d6 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:36,917 t=2026-12-06T18:22:36+0000 lvl=info msg="join connections" obj=join id=505c3d0a11a6 l=127.0.0.1:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,664 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=aef8220c682a l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,664 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=a70963e288f5 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,664 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=5fb916e405ec l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,665 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=353c31b80a0b l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,665 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=8981fdac7594 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:22:37,665 t=2026-12-06T18:22:37+0000 lvl=info msg="join connections" obj=join id=34f7cc181344 l=[::1]:4040 r=[2409:40c4:341:e16a:9155:9dce:fb58:54c7]:65388
+2026-12-06 18:26:15,864 csv.gz to parquet conversion: 272.3s
+2026-12-06 18:26:54,309 no cache 0.59s | cache build 34.72s | cached 0.47s
+2026-12-06 18:29:09,880 KeyboardInterrupt while sending command.
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/dist-packages/py4j/java_gateway.py", line 1038, in send_command
+    response = connection.send_command(command)
+  File "/usr/local/lib/python3.13/dist-packages/py4j/clientserver.py", line 535, in send_command
+    answer = smart_decode(self.stream.readline()[:-1])
+                          ~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.13/socket.py", line 723, in readinto
+    return self._sock.recv_into(b)
+           ~~~~~~~~~~~~~~~~~~~~^^^
+KeyboardInterrupt
+2026-12-06 18:29:09,883 t=2026-12-06T18:29:09+0000 lvl=info msg="INFO received stop request obj=app stopReq=\"{err:<nil> restart:false}\""
+2026-12-06 18:29:09,895 Search for sockets that match local addr ('127.0.0.1', 53564) and remote addr ('127.0.0.1', 43305)
+2026-12-06 18:29:09,895 Shutting down matched socket <socket.socket fd=50, family=2, type=1, proto=0, laddr=('127.0.0.1', 53572), raddr=('127.0.0.1', 43305)>
+2026-12-06 18:29:09,895 Close connection stream
+2026-12-06 18:29:09,895 Send shutdown request for the Java socket 127.0.0.1, remote port 53564, local port 43305
+2026-12-06 18:29:09,895 Close connection
+2026-12-06 18:29:09,895 Closing down clientserver connection
+2026-12-06 18:29:09,896 Connection is closed
+2026-12-06 18:29:09,896 Finished shutdown of socket None
+2026-12-06 18:29:09,896 Shutting down the current connection <py4j.clientserver.ClientServerConnection object at 0x7aaaa9eba3c0>
+2026-12-06 18:29:09,896 Close connection stream
+2026-12-06 18:29:09,896 Send shutdown request for the Java socket 127.0.0.1, remote port 53564, local port 43305
+2026-12-06 18:29:09,896 Close connection
+2026-12-06 18:29:09,896 Closing down clientserver connection
+2026-12-06 18:29:09,896 Connection is closed
+2026-12-06 18:33:09,031 train/test cache materialization: 142.61s
+2026-12-06 18:34:53,216 baseline LR fit: 104.05s
+2026-12-06 18:35:35,007 baseline: acc 0.6423 f1 0.6378 auc 0.6851
+2026-12-06 18:35:39,282 cached count run 1: 4.27s
+2026-12-06 18:35:40,730 cached count run 2: 1.45s
+2026-12-06 18:35:43,010 cached count run 3: 2.28s
+2026-12-06 18:37:10,892 LR fit (full train) run 1: 87.88s
+2026-12-06 18:38:33,994 LR fit (full train) run 2: 83.10s
+2026-12-06 18:40:02,013 LR fit (full train) run 3: 88.02s
+2026-12-06 18:43:47,708 Closing down clientserver connection
+2026-12-06 18:43:47,711 CrossValidator fit: 170.52s
+2026-12-06 18:47:00,978 tuned: acc 0.6419 f1 0.6370 auc 0.6850
+2026-12-06 18:54:03,165 GBT: acc 0.7061 f1 0.7060 auc 0.7795 fit 218s
